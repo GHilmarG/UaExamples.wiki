@@ -1,6 +1,6 @@
 ##  A few examples of how to solve ice-flow problems with Úa
                        
-Put these examples in a separate folder, and make sure the source folder is on Matlab path.
+Put these examples in a separate folder, and make sure the source folder is on the Matlab path.
 
 Every Run and every Example needs to be in a separate sub-folder.
 
