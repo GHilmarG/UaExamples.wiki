@@ -1,5 +1,12 @@
-## # A few examples of how to solve ice-flow problems with Úa
+##  A few examples of how to solve ice-flow problems with Úa
                        
+Put these examples in a separate folder, and make sure the source folder is on Matlab path.
+
+Every Run and every Example needs to be in a separate sub-folder.
+
+GitHub only set limits on individual files sizes and therefore some more realistic examples that make use or large data files could not be uploaded.  These can be obtained from a OneDrive folder, write to ghg@bas.ac.uk to get a link and access to that OneDrive folder.
+
+A typical folder structure might be something like:
 
 
                                           Ua
@@ -10,5 +17,5 @@
                                            |                                            |  
                                  ---------------------                     --------------------------  
                                 |          |          |                     |        |       |      |
-                              Ex1        Ex2        Ex3                  Model1    Model2  Model2  Model4
+                              Ex1        Ex2        Ex3                  Model1    Model2  Model3  Model4
 
