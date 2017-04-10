@@ -13,11 +13,13 @@ A typical folder structure might be something like:
                                            |
           -------------------------------------------------------------------------------
           |                                |                                            |  
-        Source                           Examples                                     Runs
+        Source                          Examples                                      Runs
                                            |                                            |  
                                  ---------------------                     --------------------------  
                                 |          |          |                     |        |       |      |
                               Ex1        Ex2        Ex3                  Model1    Model2  Model3  Model4
+
+
 
 
 
