@@ -23,7 +23,7 @@ A typical folder structure might be something like:
 
 
 
-Note: GitHub sets limits on individual files sizes and therefore some more realistic examples that make use of large data files could not be uploaded.  These can be obtained from a OneDrive folder, write to ghg@bas.ac.uk to get a link and access to that OneDrive folder.
+Note: GitHub sets limits on individual files sizes and therefore some more realistic examples that make use of large data files could not be uploaded.  These can be obtained from a OneDrive folder, write to hilmar.gudmundsson@northumbria.ac.uk to get a link and access to that OneDrive folder.
 
 
 
